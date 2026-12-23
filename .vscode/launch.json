@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Connectly - Android emulator",
+            "request": "launch",
+            "type": "dart",
+            "dartDefineFromFile": "dart-define-emulator.env"
+        },
+        {
+            "name": "Connectly - physical Android device",
+            "request": "launch",
+            "type": "dart",
+            "dartDefineFromFile": "dart-define-physical.env"
+        }
+    ]
+}
